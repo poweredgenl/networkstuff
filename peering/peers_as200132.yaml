@@ -408,3 +408,23 @@ AS200020:
     export: AS200132:AS-NETONE-NL
     on:
       - amsix
+
+AS36351:
+    description: IBM Cloud
+    import: AS-SOFTLAYER
+    export: AS200132:AS-NETONE-NL
+    only_with:
+      - 80.249.210.82
+      - 2001:7f8:1::a503:6351:1
+
+AS36231:
+    description: Tempest
+    import: AS36231:AS-ALL
+    export: AS200132:AS-NETONE-NL
+
+AS212513:
+    description: OSNET Telekom
+    import: AS212513:AS-OSNET-DC
+    export: AS200132:AS-NETONE-NL
+
+
